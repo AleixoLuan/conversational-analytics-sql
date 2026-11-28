@@ -2,8 +2,15 @@
 
 Projeto de análise de dados e métricas de atendimento conversacional (Bot vs. Humano) utilizando **SQLite** e **Python**.
 
+## 📸 Demonstração no Terminal
+
 ## 🎯 Objetivo
 Simular um banco de dados relacional de uma plataforma de atendimento multicanal (WhatsApp, Instagram e Webchat) e extrai indicadores estratégicos de negócio por meio de consultas SQL estruturadas.
+
+## 📸 Demonstração no Terminal
+
+<img width="766" height="402" alt="image" src="https://github.com/user-attachments/assets/263a81da-3273-4b62-aadc-ca04bca20112" />
+
 
 ## 🛠️ Tecnologias Utilizadas
 * **Python 3** (biblioteca nativa `sqlite3`)
